@@ -33,9 +33,23 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# Claude settings (personal)
+.claude/
+
+# Database file (generated, not source)
+prisma/dev.db
+prisma/*.db*
+
+# Documentation files (can be removed if not needed)
+CLAUDE.md
+DECISIONS.md
+PLAN.md
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
