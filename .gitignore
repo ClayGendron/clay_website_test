@@ -48,6 +48,9 @@ PLAN.md
 # vercel
 .vercel
 
+# idea
+.idea
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
